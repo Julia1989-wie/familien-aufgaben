@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#effaf3">
+  <title>Familien-Aufgaben</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" aria-labelledby="app-title">
+    <header class="app__header">
+      <div>
+        <p class="app__eyebrow">Für unsere Familie</p>
+        <h1 id="app-title">Familien-Aufgaben</h1>
+      </div>
+      <button class="add-button" id="add-task-button" type="button" aria-label="Neue Aufgabe hinzufügen">
+        <span aria-hidden="true">+</span>
+        <span class="add-button__text">Neue Aufgabe</span>
+      </button>
+    </header>
+
+    <form class="task-form" id="task-form" hidden>
+      <label for="task-input">Was soll erledigt werden?</label>
+      <div class="task-form__row">
+        <input
+          id="task-input"
+          name="task"
+          type="text"
+          maxlength="120"
+          autocomplete="off"
+          placeholder="z. B. Zimmer aufräumen"
+          required
+        >
+        <button class="save-button" type="submit">Hinzufügen</button>
+      </div>
+    </form>
+
+    <p class="status" id="task-status" aria-live="polite"></p>
+    <ul class="task-list" id="task-list" aria-label="Aufgabenliste"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
